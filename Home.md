@@ -10,6 +10,7 @@ It will show the poster on the left, the titles of the movie, year of the movie 
 
 when you click on the movies from the list, it will show you all the details about the movies.
 A back button on the top left of the apps allows you to back to the home page.
+
 ![image](https://user-images.githubusercontent.com/97239900/167299848-17373b5c-d532-4906-8958-662b0e1f70d6.png) 
 ![image](https://user-images.githubusercontent.com/97239900/167299860-ee3674a6-3710-48cd-92c6-3c6d1a291bc7.png)
 
